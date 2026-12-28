@@ -2,6 +2,9 @@ module gorm.io/driver/mysql
 
 go 1.18
 
+// SQL injection in Migrator.CreateView (CVE-2026-142187)
+retract [v0.1.0, v1.6.0]
+
 require (
 	github.com/go-sql-driver/mysql v1.8.1
 	gorm.io/gorm v1.30.0
